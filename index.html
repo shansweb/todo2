@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do List</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+
+		<div class="todo">ToDo приложение</div>
+		<div class="h4">список задач на сегодня</div>
+
+		<!-- Form -->
+		<div class="card" >
+			<div class="card-header">Добавить новую задачу</div>
+			<div class="card-body">
+				<form id="form">
+					<div class="form-group">
+						<input type="text" class="form-control" id="taskInput" placeholder="Текст задачи" required>
+					</div>
+					<button type="submit" class="btn-primary">Добавить</button>
+				</form>
+			</div>
+		</div>
+		<!-- //Form  -->
+		<!-- <button id="removeDoneTasks" class="btn btn-secondary mt-4 float-right">Удалить выполненные задачи</button> -->
+
+		<!-- List of tasks -->
+		<div class="card">
+			<ul id="tasksList" class="list-group list-group-flush">
+
+				<!-- <li id="emptyList" class="list-group-item empty-list">
+					<div class="empty-list__title">Список дел пуст</div>
+				</li> -->
+
+				<!-- <li class="list-group-item d-flex justify-content-between task-item">
+					<span class="task-title">Купить молоко</span>
+					<div class="task-item__buttons">
+						<button type="button" data-action="done" class="btn-action">
+							<img src="./img/tick.svg" alt="Done" width="18" height="18">
+						</button>
+						<button type="button" data-action="delete" class="btn-action">
+							<img src="./img/cross.svg" alt="Done" width="18" height="18">
+						</button>
+					</div>
+				</li> -->
+
+			</ul>
+		</div>
+		<!-- //List of tasks -->
+
+	</div>
+<script src="./script.js"></script>
+</body>
+</html>
